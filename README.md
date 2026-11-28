@@ -115,6 +115,90 @@ python3 groomerio_agent.py tools     # list Cotlet.dev tools
 python3 groomerio_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Groomer.io
+
+These are real jobs Groomer.io users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Groomer.io account.
+
+### Rebooking and campaigns
+
+#### Can ChatGPT or Claude tell me who is overdue for a groom and has nothing booked in Groomer.io?
+
+Yes. Groomer.io's Campaigns screen has a Hasn't been groomed since audience. With Cotlet, ChatGPT or Claude reads your customers and calendar, lists overdue clients with no future appointment, with pet, phone and usual service, and drafts a rebook text for each. Nothing is sent until you say yes.
+
+Ask your agent: "List Groomer.io clients whose last groom was over 6 weeks ago with no future appointment, with pet name, phone and usual service. Draft a rebook text for each. Send nothing."
+
+As an API endpoint: Yes. Do the check once with your agent in Cotlet and save it as an endpoint, then call it every Monday from n8n, Make or Zapier to get the overdue list in Slack or email.
+
+#### Can ChatGPT or Claude prepare a mass text to clients who stopped coming to my Groomer.io salon?
+
+Partly. Groomer.io sends campaigns itself and shows the audience size and price. With Cotlet, your agent picks clients not groomed in 8 weeks in your zip codes and drafts the text, starting with your company name. You pay and send it yourself. Cotlet does not pay or send texts.
+
+Ask your agent: "Draft a Groomer.io text campaign for clients not groomed in 8 weeks in my zip codes, starting with my company name. Show the audience size and price."
+
+### Calendar and requests
+
+#### Can ChatGPT or Claude check tomorrow's calendar for impossible days in Groomer.io?
+
+Yes. With Cotlet, ChatGPT or Claude reads tomorrow's Groomer.io calendar for each groomer, flags overlaps, a big breed in a short slot and groomers with more dogs than the slot limit, and suggests what to move. Nothing moves until you say yes.
+
+Ask your agent: "Look at tomorrow's Groomer.io calendar for each groomer. Flag overlaps, a big breed in a short slot and more dogs than the slot limit, and suggest what to move."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every evening from n8n, Make or Zapier to get the flagged days by email.
+
+#### Can ChatGPT or Claude answer new online requests in Groomer.io for me?
+
+Yes. With Cotlet, your agent opens Online Requests in your Groomer.io account, lists each with pet, service and requested time range, marks days you set as full and drafts a confirm, decline or reschedule text. Nothing is confirmed or sent until you say yes.
+
+Ask your agent: "List open Groomer.io online requests with pet, service and time range. Mark requests for days I marked full. Draft a confirm, decline or reschedule text for each."
+
+As an API endpoint: Yes. Save the open-request list as an endpoint in Cotlet and call it every hour from n8n, Make or Zapier to get new requests in Slack.
+
+### No-shows and deposits
+
+#### Can ChatGPT or Claude list no-shows, late cancels and deposits in Groomer.io?
+
+Yes. With Cotlet, ChatGPT or Claude reads this month's appointments and the Deposit Status report in your Groomer.io account and lists no-shows and late cancels with the client, deposit status and whether a card is on file. It charges and refunds nothing.
+
+Ask your agent: "List this month's Groomer.io no-shows and late cancels with the client, deposit status and whether a card is on file. Do not charge or refund anything."
+
+As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to get last week's no-shows in your inbox.
+
+### Reports and payroll
+
+#### Can ChatGPT or Claude give me my weekly numbers from Groomer.io in one answer?
+
+Partly. Groomer.io's Transaction Summary report states it cannot be exported. With Cotlet, your agent reads the reports in your signed-in account and gives you last week's revenue by service and by groomer, tips and deposits, compared with the week before.
+
+Ask your agent: "Give me last week's Groomer.io revenue by service and by groomer, tips and deposits received, compared with the week before."
+
+As an API endpoint: Yes. Save the weekly read as an endpoint in Cotlet that returns JSON, and call it every Monday from n8n, Make or Zapier to post it in Slack.
+
+#### Can ChatGPT or Claude add up commission and tips per groomer in Groomer.io?
+
+Yes. Groomer.io has Payroll Management with Time Sheets and Service Commissions. With Cotlet, your agent reads completed appointments for the last two weeks, adds up each groomer's commission and tips and gives you a table you can send to your bookkeeper.
+
+Ask your agent: "Add up each Groomer.io groomer's commission and tips for the last two weeks from completed appointments and give me a table for my bookkeeper."
+
+As an API endpoint: Yes. Save the commission table as an endpoint in Cotlet and call it every second Friday from n8n, Make or Zapier to email it to your bookkeeper.
+
+### Clients and forms
+
+#### Can ChatGPT or Claude get my Groomer.io client list out to a sheet or another tool?
+
+Yes. Groomer.io's help centre shows no customer export. With Cotlet, your agent reads the customers and pets in your signed-in account and fills a sheet with each client, pet names, last visit and next appointment. It is a copy you keep. Nothing changes in Groomer.io.
+
+Ask your agent: "Export every Groomer.io client with pet names, last visit and next appointment to a sheet I can use for my bookkeeping."
+
+As an API endpoint: Yes. Save the client read as an endpoint in Cotlet and call it every month from n8n, Make or Zapier to refresh a Google Sheet or feed your voice assistant.
+
+#### Can ChatGPT or Claude check new client forms and vaccinations in Groomer.io?
+
+Yes. Groomer.io's Online Scheduling has an intake page and requirements. With Cotlet, your agent reads clients who booked in the last week, lists those who have not completed the requirements or have no vaccination note and drafts a reminder for each. Nothing is sent until you say yes.
+
+Ask your agent: "Which Groomer.io clients booked in the last week have not completed the intake requirements or have no vaccination note? List them and draft a reminder for each."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the list by email.
+
 ## Questions from Groomer.io users
 
 **Does Groomer.io have an API?**
