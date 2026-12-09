@@ -131,7 +131,7 @@ As an API endpoint: Yes. Do the check once with your agent in Cotlet and save it
 
 #### Can ChatGPT or Claude prepare a mass text to clients who stopped coming to my Groomer.io salon?
 
-Partly. Groomer.io sends campaigns itself and shows the audience size and price. With Cotlet, your agent picks clients not groomed in 8 weeks in your zip codes and drafts the text, starting with your company name. You pay and send it yourself. Cotlet does not pay or send texts.
+Yes. Groomer.io sends campaigns itself and shows the audience size and price. With Cotlet, your agent picks clients not groomed in 8 weeks in your zip codes and drafts the text, starting with your company name, as a list or Google Sheet. You pay and send it yourself. Cotlet does not pay or send texts.
 
 Ask your agent: "Draft a Groomer.io text campaign for clients not groomed in 8 weeks in my zip codes, starting with my company name. Show the audience size and price."
 
@@ -167,7 +167,7 @@ As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it ever
 
 #### Can ChatGPT or Claude give me my weekly numbers from Groomer.io in one answer?
 
-Partly. Groomer.io's Transaction Summary report states it cannot be exported. With Cotlet, your agent reads the reports in your signed-in account and gives you last week's revenue by service and by groomer, tips and deposits, compared with the week before.
+Yes. Groomer.io's Transaction Summary report states it cannot be exported. With Cotlet, your agent reads the reports in your signed-in account and gives you last week's revenue by service and by groomer, tips and deposits, compared with the week before, as a table or Google Sheet. An automation can run it every Monday in the cloud.
 
 Ask your agent: "Give me last week's Groomer.io revenue by service and by groomer, tips and deposits received, compared with the week before."
 
